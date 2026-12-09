@@ -29,17 +29,17 @@ History of internet and practice HTML/CSS repo
 Save after each change and watch your page update.
 
 **HTML** (in `index.html`)
-1. Change the words inside an `<h1>` heading.
+1. Change the words inside an `<h1>` heading. X
 2. Rewrite one `<p>` paragraph in your own words.
-3. Add **bold** or *italic* text with `<b>` or `<i>`.
-4. Change where a link goes by editing the `href="..."` in an `<a>` tag.
-5. Swap an image by changing the `src="..."` in an `<img>` tag (try a GIF from Gifcities).
+3. Add **bold** or *italic* text with `<b>` or `<i>`. X
+4. Change where a link goes by editing the `href="..."` in an `<a>` tag. X
+5. Swap an image by changing the `src="..."` in an `<img>` tag (try a GIF from Gifcities). X
 6. Make text scroll, 1999-style: `<marquee>Welcome to my page!</marquee>`
 
 **CSS** (in the `.css` file)
 
-7. Change the page color: `background-color: black;`
-8. Change the text color: `color: lime;`
+7. Change the page color: `background-color: black;` 
+8. Change the text color: `color: lime;` X
 9. Change the font: `font-family: "Comic Sans MS";`
 10. Add a tiled background: `background-image: url("your-gif-link");`
 
